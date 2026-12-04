@@ -1,4 +1,5 @@
-streamlit>=1.50
+streamlit
 pandas
 requests
 altair
+python-dotenv
